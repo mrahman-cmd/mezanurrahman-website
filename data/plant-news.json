@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T08:31:49Z",
+  "updated": "2026-12-01T02:16:05Z",
   "items": [
     {
       "title": "PagMPK3 enhances salinity tolerance and drought resistance of transgenic poplar",
@@ -23,6 +23,13 @@
       "summary": "Peer-reviewed research related to plant abiotic stress, stress tolerance, or climate resilience."
     },
     {
+      "title": "Integrated physiological, phenolic and histological profiling of heat-primed somatic P. radiata plants under abiotic stress.",
+      "link": "https://doi.org/10.1016/j.plantsci.2026.113612",
+      "source": "Plant Science",
+      "pubDate": "2027-02-01T00:00:00Z",
+      "summary": "Peer-reviewed research related to plant abiotic stress, stress tolerance, or climate resilience."
+    },
+    {
       "title": "StHSFB2A enhances potato tolerance to combined heat–drought stress by modulating redox homeostasis and osmotic adjustment",
       "link": "https://doi.org/10.1016/j.plantsci.2026.113603",
       "source": "Plant Science",
@@ -39,6 +46,13 @@
     {
       "title": "Integrative profiling of miRNA–gene networks associated with wheat detoxification responses under combined abiotic stress",
       "link": "https://doi.org/10.1016/j.plantsci.2026.113600",
+      "source": "Plant Science",
+      "pubDate": "2027-02-01T00:00:00Z",
+      "summary": "Peer-reviewed research related to plant abiotic stress, stress tolerance, or climate resilience."
+    },
+    {
+      "title": "The miPEP156e-miR156-SPL2 module functions in rice salt tolerance by regulating ion and ROS homeostasis",
+      "link": "https://doi.org/10.1016/j.plantsci.2026.113606",
       "source": "Plant Science",
       "pubDate": "2027-02-01T00:00:00Z",
       "summary": "Peer-reviewed research related to plant abiotic stress, stress tolerance, or climate resilience."
@@ -69,20 +83,6 @@
       "link": "https://doi.org/10.1016/j.plantsci.2026.113598",
       "source": "Plant Science",
       "pubDate": "2027-02-01T00:00:00Z",
-      "summary": "Peer-reviewed research related to plant abiotic stress, stress tolerance, or climate resilience."
-    },
-    {
-      "title": "Functional analysis of the U-box ubiquitin E3 ligase gene Gracilariopsis lemaneiformis GlPRP19 in heat stress response",
-      "link": "https://doi.org/10.1016/j.plantsci.2026.113592",
-      "source": "Plant Science",
-      "pubDate": "2027-02-01T00:00:00Z",
-      "summary": "Peer-reviewed research related to plant abiotic stress, stress tolerance, or climate resilience."
-    },
-    {
-      "title": "Genome-wide characterization of Ferritin gene family reveals BnaFER1.1 as a key regulator of salt stress tolerance in rapeseed (Brassica napus)",
-      "link": "https://doi.org/10.1016/j.plantsci.2026.113528",
-      "source": "Plant Science",
-      "pubDate": "2027-01-01T00:00:00Z",
       "summary": "Peer-reviewed research related to plant abiotic stress, stress tolerance, or climate resilience."
     }
   ]

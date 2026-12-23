@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T13:57:27Z",
+  "updated": "2026-12-23T23:03:27Z",
   "items": [
     {
       "title": "RsPIF4a attenuates cold stress tolerance and taproot growth in association with altered auxin accumulation in radish (Raphanus sativus L.)",
@@ -32,6 +32,13 @@
     {
       "title": "Reactive oxygen species homeostasis at the plant-rhizosphere interface under abiotic stress: Roles of biochar, nanomaterials and microorganisms",
       "link": "https://doi.org/10.1016/j.plantsci.2026.113618",
+      "source": "Plant Science",
+      "pubDate": "2027-03-01T00:00:00Z",
+      "summary": "Peer-reviewed research related to plant abiotic stress, stress tolerance, or climate resilience."
+    },
+    {
+      "title": "The OsSAPK10-OsDOF4 phosphorylation module integrates ABA signaling under osmotic stress in rice",
+      "link": "https://doi.org/10.1016/j.plantsci.2026.113663",
       "source": "Plant Science",
       "pubDate": "2027-03-01T00:00:00Z",
       "summary": "Peer-reviewed research related to plant abiotic stress, stress tolerance, or climate resilience."
@@ -76,13 +83,6 @@
       "link": "https://doi.org/10.1016/j.plantsci.2026.113633",
       "source": "Plant Science",
       "pubDate": "2027-03-01T00:00:00Z",
-      "summary": "Peer-reviewed research related to plant abiotic stress, stress tolerance, or climate resilience."
-    },
-    {
-      "title": "A homeobox transcription factor SbATH1 from sweet sorghum (Sorghum bicolor) confers increased plant size, seed weight, drought tolerance and early maturity in green foxtail (Setaria viridis)",
-      "link": "https://doi.org/10.1016/j.plantsci.2026.113601",
-      "source": "Plant Science",
-      "pubDate": "2027-02-01T00:00:00Z",
       "summary": "Peer-reviewed research related to plant abiotic stress, stress tolerance, or climate resilience."
     }
   ]
